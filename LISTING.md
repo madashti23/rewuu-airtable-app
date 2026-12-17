@@ -16,7 +16,7 @@ AI customer feedback software
 
 ## Short description (one sentence)
 
-Share your Rewuu feedback form link from your Airtable base, copy it for customers, and log feedback requests in your table.
+Save your Rewuu feedback form link, copy it, and log feedback requests in Airtable.
 
 ## Longer description
 
